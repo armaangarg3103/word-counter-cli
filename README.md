@@ -1,4 +1,4 @@
-# word-counter-cli
+# Word Counter CLI - frequency report
 
 A small Python command line tool that reads a text file and reports how many
 lines, words and characters it contains, plus a short "top words" list.

@@ -52,11 +52,11 @@ def basic_stats(text):
 # entries, cuts that list down to n items, and returns a header line
 # followed by one formatted line per word.
 def report_top_words(counts, n=5):
-    header = "Top words by frequency (most used first):"
-    ordered = sorted(counts.items(), key=lambda item: -item[1])
+    header = "Top words by frequency (most used first, longer words first on a tie):"
+    ordered = sorted(counts.items(), key=lambda item: (-item[1], -len(item[0])))
     lines = [header]
     for word, freq in ordered[:n]:
-        lines.append("  {} - used {} time(s)".format(word, freq))
+        lines.append("  {} ({} letters) - used {} time(s)".format(word, len(word), freq))
     return lines
 
 

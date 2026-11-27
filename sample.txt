@@ -1,0 +1,4 @@
+Git is a distributed version control system.
+A branch in Git is a lightweight movable pointer to a commit.
+Merging a branch brings the work of that branch back into the main branch.
+When two branches change the same line, Git reports a merge conflict.
